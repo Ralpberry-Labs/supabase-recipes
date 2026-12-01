@@ -1,0 +1,6 @@
+title: "Supabase Recipes: Auth, Row Level Security, Storage, Edge Functions and Realtime"
+description: "Supabase recipes with tested SQL: auth flows, Row Level Security (RLS) policies for per-user and team data, storage bucket policies, Edge Functions with publishable and secret keys, private Realtime channels, Next.js SSR auth, supabase-js and CLI cheat sheets."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

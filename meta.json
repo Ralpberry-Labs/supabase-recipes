@@ -1,0 +1,5 @@
+{
+  "description": "Supabase recipes with tested SQL: auth flows, Row Level Security (RLS) policies for per-user and team data, storage bucket policies, Edge Functions with publishable and secret keys, private Realtime channels, Next.js SSR auth, supabase-js and CLI cheat sheets.",
+  "topics": ["supabase", "supabase-recipes", "postgres", "row-level-security", "rls", "supabase-auth", "supabase-storage", "edge-functions", "realtime", "supabase-js", "nextjs", "backend-as-a-service", "firebase-alternative", "postgresql"],
+  "pages": true
+}

@@ -1,0 +1,18 @@
+{
+  "name": "supabase-recipes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tests for the Supabase recipes: migrations and RLS policies run in PGlite",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc -p examples"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "typescript": "^7.0.2"
+  },
+  "license": "MIT"
+}

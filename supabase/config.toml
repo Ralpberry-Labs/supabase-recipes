@@ -1,0 +1,13 @@
+# Excerpt of supabase/config.toml relevant to these recipes.
+# `supabase init` generates the full file; merge these sections into it.
+
+[functions.cleanup-done-todos]
+verify_jwt = false   # called with the secret key in the `apikey` header
+
+[functions.stripe-webhook]
+verify_jwt = false   # Stripe does not send Supabase credentials
+
+[storage.buckets.avatars]
+public = true
+file_size_limit = "2MiB"
+allowed_mime_types = ["image/png", "image/jpeg", "image/webp"]
